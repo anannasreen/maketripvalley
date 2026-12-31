@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Housewarming Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:housewarming-abdul-latheef-shamna-20260530@maketripvalley
+DTSTAMP:20261231T000000Z
+DTSTART:20260530T190000
+SUMMARY:Housewarming of Abdul Latheef Ettol & Shamna Abdul Latheef
+LOCATION:Mattool St 36, Shamna Nivas
+END:VEVENT
+END:VCALENDAR
